@@ -1,0 +1,8 @@
+{
+  "name": "Remix Oromia Agricultural Research Institute",
+  "description": "Dynamic research and portal management web app for Oromia Agricultural Research Institute (Insiititiyuutii Qorannoo Qonna Oromiyaa) with real-time Google Sheets content sync across 10 Directorates and 19 Research Centers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
